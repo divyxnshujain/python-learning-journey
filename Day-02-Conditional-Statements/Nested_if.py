@@ -1,76 +1,76 @@
-# age = 20
-# citizen = True
+age = 20
+citizen = True
 
-# if age >= 18:
-#     if citizen:
-#         print("Eligible to vote")
-#     else:
-#         print("Citizenship required")
-# else:
-#     print("Age must be 18 or above")
-
-
-
-
-# num = int(input("Enter a number: "))
-
-# if num > 0:
-#     print("Positive number")
-
-#     if num % 2 == 0:
-#         print("Even number")
-#     else:
-#         print("Odd number")
-
-# else:
-#     print("Not a positive number")
+if age >= 18:
+    if citizen:
+        print("Eligible to vote")
+    else:
+        print("Citizenship required")
+else:
+    print("Age must be 18 or above")
 
 
 
 
-# num = int(input("Enter a number: "))
+num = int(input("Enter a number: "))
 
-# if num > 0:
-#     if num <= 100:
-#         print("Number is between 1 and 100")
-#     else:
-#         print("Number is greater than 100")
-# else:
-#     print("Number is zero or negative")
+if num > 0:
+    print("Positive number")
 
+    if num % 2 == 0:
+        print("Even number")
+    else:
+        print("Odd number")
 
-
-
-
-# username = "admin"
-# password = "1234"
-
-# if username == "admin":
-#     if password == "1234":
-#         print("Login successful")
-#     else:
-#         print("Wrong password")
-# else:
-#     print("Wrong username")
+else:
+    print("Not a positive number")
 
 
 
 
-# balance = 5000
-# amount = 2000
+num = int(input("Enter a number: "))
 
-# if amount > 0:
+if num > 0:
+    if num <= 100:
+        print("Number is between 1 and 100")
+    else:
+        print("Number is greater than 100")
+else:
+    print("Number is zero or negative")
 
-#     if amount <= balance:
-#         balance = balance - amount
-#         print("Withdrawal successful")
-#         print("Remaining balance:", balance)
 
-#     else:
-#         print("Insufficient balance")
 
-# else:
-#     print("Invalid amount")
+
+
+username = "admin"
+password = "1234"
+
+if username == "admin":
+    if password == "1234":
+        print("Login successful")
+    else:
+        print("Wrong password")
+else:
+    print("Wrong username")
+
+
+
+
+balance = 5000
+amount = 2000
+
+if amount > 0:
+
+    if amount <= balance:
+        balance = balance - amount
+        print("Withdrawal successful")
+        print("Remaining balance:", balance)
+
+    else:
+        print("Insufficient balance")
+
+else:
+    print("Invalid amount")
 
 
 
